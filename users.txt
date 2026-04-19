@@ -1,0 +1,6 @@
+101,Aayush,student
+102,Bishwash,admin
+103,David_Rai,student
+104,Sita,student
+105,Hari,student
+107,Ram,student
